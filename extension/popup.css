@@ -1,0 +1,16 @@
+body{width:304px;margin:0;background:#17161c;color:#f6f4fb;font:14px system-ui}
+header,label,footer{display:flex;align-items:center;justify-content:space-between}
+header{padding:16px;background:#23212c;gap:10px}
+h1{font-size:17px;margin:0 auto 0 0;letter-spacing:-.4px}
+main{padding:0 10px 12px}
+h2{font-size:11px;text-transform:uppercase;letter-spacing:1.5px;color:#c2abff;margin:15px 8px 5px}
+label{cursor:pointer;padding:7px 8px;border-radius:7px}
+label:hover{background:#292633}
+input{appearance:none;cursor:pointer;background:#56535f;border-radius:14px;width:34px;height:20px;margin:0;padding:3px}
+input:before{content:"";display:block;width:14px;height:14px;border-radius:100%;background:white}
+input:checked{background:#baa0ff}
+input:checked:before{transform:translateX(14px);background:#241735}
+body:has(#enabled:not(:checked)) main{opacity:.65}
+footer{border-top:1px solid #36333d;padding:12px 18px;font-size:12px;color:#b9b5c5}
+button{color:#d1beff;font:inherit;background:none;border:none;padding:3px 0;cursor:pointer}
+button:hover{text-decoration:underline}

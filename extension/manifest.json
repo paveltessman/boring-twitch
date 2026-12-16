@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Boring Twitch",
+  "description": "Choose which recommendations, alerts and chat extras to hide on Twitch.",
+  "version": "1.0.0",
+  "permissions": ["storage"],
+  "action": {"default_popup": "popup.html", "default_title": "Boring Twitch"},
+  "content_scripts": [{
+    "matches": ["https://www.twitch.tv/*", "https://twitch.tv/*"],
+    "run_at": "document_start",
+    "js": ["filters.js", "content.js"]
+  }]
+}
