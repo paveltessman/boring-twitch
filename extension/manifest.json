@@ -4,7 +4,12 @@
   "description": "Choose which recommendations, alerts and chat extras to hide on Twitch.",
   "version": "1.0.0",
   "permissions": ["storage"],
-  "action": {"default_popup": "popup.html", "default_title": "Boring Twitch"},
+  "background": {"service_worker": "background.js"},
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Boring Twitch",
+    "default_icon": {"16": "icons/active-16.png", "32": "icons/active-32.png"}
+  },
   "content_scripts": [{
     "matches": ["https://www.twitch.tv/*", "https://twitch.tv/*"],
     "run_at": "document_start",
