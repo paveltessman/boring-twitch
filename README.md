@@ -8,7 +8,7 @@ control over what you see when you open Twitch, pick a stream, or join chat.
 
 - **Go straight to the channels you follow.** Opening the Twitch homepage takes you
   to [Following Live](https://www.twitch.tv/directory/following/live). You can also
-  hide suggested channels in the sidebar.
+  hide active channels and sidebar recommendations.
 - **Keep chat focused on the conversation.** Hide watch streak prompts while keeping
   regular messages visible. You can also hide channel points and the viewer count if you
   find yourself checking them during a stream.
@@ -19,7 +19,7 @@ Each filter works independently. **Turning a filter on hides that part of Twitch
 
 | Filter                | What it hides                                   | Default |
 | --------------------- | ----------------------------------------------- | ------- |
-| Suggested channels    | Channel recommendations in the sidebar          | Hidden  |
+| Sidebar recommendations | Active channels, suggested channels and recommended categories | Hidden  |
 | Featured carousel     | Featured streams at the top of the homepage     | Hidden  |
 | Home feed             | Recommendation rows below the carousel          | Hidden  |
 | Notification inbox    | The inbox button in the navigation bar          | Hidden  |

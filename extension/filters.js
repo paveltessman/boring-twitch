@@ -6,10 +6,17 @@ function targets(...names) {
 }
 
 const filters = [
-  ['Discover', 'sidebar', 'Suggested channels', true, [
+  ['Discover', 'sidebar', 'Sidebar recommendations', true, [
     ...targets('recommended-channels', 'side-nav-recommended-channels'),
+    ...['active-channels', 'recommended-categories'].flatMap(name => {
+      const markers = targets(name, 'side-nav-' + name);
+      return [...markers.map(marker => '.side-nav-section' + marker),
+        '.side-nav-section:has(' + markers.join(',') + ')',
+        ...targets('side-nav-' + name)];
+    }),
     '.side-nav-section:has([data-a-target*="recommended"])',
-    ...['Recommended Channels', 'Live Channels', 'Similar Channels', 'Viewers Also Watch',
+    ...['Active Channels', 'Recommended Categories', 'Активные каналы', 'Рекомендуемые категории',
+      'Recommended Channels', 'Live Channels', 'Similar Channels', 'Viewers Also Watch',
       'Рекомендуемые каналы', 'Каналы в эфире', 'Похожие каналы', 'Зрители также смотрят',
       'Empfohlene Kanäle', 'Live-Kanäle', 'Canaux recommandés', 'Chaînes recommandées',
       'Canales recomendados', 'Canales en directo', 'Canais recomendados'].map(
