@@ -30,8 +30,19 @@ const filters = [
       'onsite-notifications-button', 'top-nav__notifications', 'inbox-button'),
     'nav button[aria-label="Notifications" i]', 'nav button[aria-label="Уведомления" i]'
   ]],
-  ['Alerts', 'whispers', 'Whispers button', false, targets('whispers-top-bar-button','top-nav__whispers')],
-  ['Alerts', 'offers', 'Prime and Bits offers', true, targets('top-nav__prime','prime-offers','get-bits-button','top-nav__bits')],
+  ['Alerts', 'whispers', 'Whispers button', true, [
+    '#whispers-top-bar-button',
+    ...targets('whisper-box-button', 'whispers-top-bar-button', 'top-nav__whispers'),
+    'nav :is(button, a)[aria-label="Whispers" i]'
+  ]],
+  ['Alerts', 'offers', 'Prime, Bits and Turbo', true, [
+    ...targets('top-nav__prime', 'prime-offers', 'get-bits-button', 'top-nav__bits',
+      'top-nav-get-bits-button', 'top-nav__turbo', 'turbo-upsell-header-button'),
+    'button[aria-label="Try 1-Month Ad-Free" i]',
+    ...['Bits', 'Get Bits', 'Turbo', 'Get Turbo', 'Try Turbo'].map(
+      label => 'nav :is(button, a)[aria-label="' + label + '" i]'),
+    'nav a:is([href="/turbo"], [href^="/turbo?"], [href="/bits"], [href^="/bits?"])'
+  ]],
   ['Stream & chat', 'streaks', 'Watch streak prompts', true, [
     ...targets('watch-streaks-snackbar','notification-streak-callout','share-watch-streak',
       'creator-chat-event--watch-streak','watch-streak-callout','watch-streak-shared'),

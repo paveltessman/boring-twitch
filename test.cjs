@@ -35,6 +35,16 @@ const assert = require('node:assert/strict');
     const check = (text, visible) => page.getByText(text).waitFor({state:visible?'visible':'hidden'});
     for (const text of ['inbox','suggestions','streak','active list','category list','related streams']) await check(text,false);
     for (const text of ['following','normal chat','points']) await check(text,true);
+    await page.evaluate(() => document.body.insertAdjacentHTML('beforeend', `
+      <button id="whispers-top-bar-button" data-a-target="whisper-box-button" aria-label="Open Threads">threads</button>
+      <button aria-label="Try 1-Month Ad-Free">turbo offer</button>`));
+    await check('threads',false);
+    await check('turbo offer',false);
+    await popup.click('#whispers');
+    await check('threads',true);
+    await check('turbo offer',false);
+    await popup.click('#offers');
+    await check('turbo offer',true);
     await check('home shelf',false);
     await popup.click('#carousel');
     await check('featured',true);

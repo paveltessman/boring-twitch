@@ -23,8 +23,8 @@ Each filter works independently. **Turning a filter on hides that part of Twitch
 | Featured carousel     | Featured streams at the top of the homepage     | Hidden  |
 | Home feed             | Recommendation rows below the carousel          | Hidden  |
 | Notification inbox    | The inbox button in the navigation bar          | Hidden  |
-| Whispers button       | The shortcut to private messages                | Visible |
-| Prime and Bits offers | Prime and Bits promotions in the navigation bar | Hidden  |
+| Whispers button       | The shortcut to private messages                | Hidden  |
+| Prime, Bits and Turbo | Prime, Bits and Turbo buttons in the navigation bar | Hidden  |
 | Watch streak prompts  | Streak reminders and milestone prompts in chat  | Hidden  |
 | Channel points        | The points balance and related animations       | Visible |
 | Viewer count          | The number of people watching a stream          | Visible |
