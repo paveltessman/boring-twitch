@@ -20,6 +20,7 @@ const assert = require('node:assert/strict');
       <section class="side-nav-section" aria-label="Active Channels">active list</section>
       <section class="side-nav-section"><h2 data-test-selector="recommended-categories">Categories</h2>
         <div>category list</div></section>
+      <section class="side-nav-section" aria-label="Example Viewers Also Watch">related streams</section>
       <button data-a-target="onsite-notifications-button">inbox</button>
       <div class="community-points-summary">points</div>
       <section id="front-page-main-content"><div>home shelf</div></section>
@@ -32,7 +33,7 @@ const assert = require('node:assert/strict');
     popup.setDefaultTimeout(3000);
     await popup.goto('chrome-extension://' + id + '/popup.html');
     const check = (text, visible) => page.getByText(text).waitFor({state:visible?'visible':'hidden'});
-    for (const text of ['inbox','suggestions','streak','active list','category list']) await check(text,false);
+    for (const text of ['inbox','suggestions','streak','active list','category list','related streams']) await check(text,false);
     for (const text of ['following','normal chat','points']) await check(text,true);
     await check('home shelf',false);
     await popup.click('#carousel');
@@ -50,6 +51,7 @@ const assert = require('node:assert/strict');
     await check('inbox',true);
     await check('active list',true);
     await check('category list',true);
+    await check('related streams',true);
     await check('points',true);
     await popup.click('button');
     await check('inbox',false);

@@ -15,6 +15,7 @@ const filters = [
         ...targets('side-nav-' + name)];
     }),
     '.side-nav-section:has([data-a-target*="recommended"])',
+    '.side-nav-section[aria-label$=" viewers also watch" i]',
     ...['Active Channels', 'Recommended Categories', 'Активные каналы', 'Рекомендуемые категории',
       'Recommended Channels', 'Live Channels', 'Similar Channels', 'Viewers Also Watch',
       'Рекомендуемые каналы', 'Каналы в эфире', 'Похожие каналы', 'Зрители также смотрят',
