@@ -6,10 +6,9 @@ control over what you see when you open Twitch, pick a stream, or join chat.
 
 ## Why use it?
 
-- **Go straight to the channels you follow.** Hide suggested channels in the sidebar and
-  open [Following](https://www.twitch.tv/directory/following/live) to see who's live.
-- **Browse when you feel like it.** Hide the featured carousel while keeping the home
-  feed visible, or hide both and use Search and Browse to find streams.
+- **Go straight to the channels you follow.** Opening the Twitch homepage takes you
+  to [Following Live](https://www.twitch.tv/directory/following/live). You can also
+  hide suggested channels in the sidebar.
 - **Keep chat focused on the conversation.** Hide watch streak prompts while keeping
   regular messages visible. You can also hide channel points and the viewer count if you
   find yourself checking them during a stream.
@@ -43,8 +42,7 @@ Open **Boring Twitch** from Chrome’s Extensions menu and toggle any filter. Ch
 apply immediately to open Twitch tabs. Use the top switch to pause all filters without
 losing your choices, or select **Reset defaults** to restore the settings in the table.
 
-**Homepage looks empty?** Both homepage filters are on by default. Turn off **Home
-feed** to bring back recommendations while leaving the carousel hidden.
+The top switch also pauses the homepage redirect.
 
 ## Privacy and limitations
 
